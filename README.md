@@ -67,10 +67,5 @@ The design focuses on **modularity, clarity, and verification** using unit-level
 
 ---
 
-## 👩‍💻 Author
-- Kriti Agrawal / Team (update as needed)
-
----
-
 ## 📜 License
 This project is for academic and educational purposes.
